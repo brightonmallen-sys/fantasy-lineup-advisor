@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Beautiful Game | Brighton Allen</title>
+  <link rel="stylesheet" href="soccer.css" />
+</head>
+<body>
+
+<!-- ON-PAGE ANCHOR TARGET -->
+<span id="top"></span>
+
+<!-- NAVBAR DIV -->
+<div id="navbar">
+  <span class="brand">⚽ The Beautiful Game</span>
+  <nav>
+    <a href="#why-soccer">Why Soccer</a>
+    <a href="#positions">Positions</a>
+    <a href="#tactics">Tactics</a>
+    <a href="#data">Data Viz</a>
+    <a href="#app-link">Lineup Advisor</a>
+    <a href="index.html">← Portfolio</a>
+  </nav>
+</div>
+
+<!-- HERO DIV -->
+<div id="hero">
+  <p class="hero-subtitle">A passion page by Brighton Allen</p>
+  <h1>The Beautiful Game</h1>
+  <p>From youth pitches in Bountiful, Utah to coaching the next generation — soccer has shaped who I am. Here's everything I love about the sport.</p>
+  <a href="#why-soccer" class="cta-btn">Explore ↓</a>
+</div>
+
+<!-- MAIN CONTENT DIV -->
+<div id="main-content">
+
+  <!-- WHY SOCCER SECTION -->
+  <div class="content-section" id="why-soccer">
+    <p class="section-eyebrow">My Story</p>
+    <h2>Why Soccer?</h2>
+    <p>
+      Soccer isn't just a sport — it's a universal language. I captained the Viewmont High School varsity team, trained youth players as a personal coach, and assisted as a coach at the high school level. The game teaches discipline, communication, and creative problem-solving under pressure. As a data science student, I've come to see soccer as a beautiful intersection of athleticism and analytics.
+    </p>
+
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/2006-06-21_Chelsea_vs_Werder_Bremen.jpg/1280px-2006-06-21_Chelsea_vs_Werder_Bremen.jpg"
+      alt="Soccer match action"
+      class="section-img"
+    />
+    <p class="img-caption">A Premier League-style clash — the tactical chess match that draws millions of fans worldwide.</p>
+
+    <a href="#top" class="anchor-link">↑ Back to top</a>
+  </div>
+
+  <!-- POSITIONS SECTION — NESTED LISTS -->
+  <div class="content-section" id="positions">
+    <p class="section-eyebrow">The Sport</p>
+    <h2>Positions & Roles</h2>
+    <p>Soccer has 11 players per side, each with a defined role. Here's how the field breaks down — and what makes each position unique:</p>
+
+    <!-- ORDERED LIST with UNORDERED LISTS NESTED INSIDE -->
+    <ol class="top-list">
+      <li>
+        <strong>Goalkeeper (GK)</strong>
+        <ul class="nested-list">
+          <li>Last line of defense</li>
+          <li>Only player allowed to use hands (within the penalty area)</li>
+          <li>Key stat: Save percentage &amp; goals conceded per game</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Defenders</strong>
+        <ul class="nested-list">
+          <li>Center-backs: aerial duels, blocking shots, organizing the backline</li>
+          <li>Full-backs &amp; wing-backs: provide width, pressing, and overlapping runs</li>
+          <li>Key stat: Tackles won, interceptions, clearances</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Midfielders</strong>
+        <ul class="nested-list">
+          <li>Defensive midfielders: break up play and protect the defense</li>
+          <li>Central midfielders: link defense to attack, control tempo</li>
+          <li>Attacking midfielders / #10s: create chances, drive forward</li>
+          <li>Key stat: Pass accuracy, progressive carries, key passes</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Forwards</strong>
+        <ul class="nested-list">
+          <li>Strikers / center-forwards: the goal-scorers</li>
+          <li>Wingers: pace and dribbling on the flanks to stretch defenses</li>
+          <li>False 9s: drop deep to create rather than just finish</li>
+          <li>Key stat: xG (expected goals), shots on target, goals + assists</li>
+        </ul>
+      </li>
+    </ol>
+
+    <a href="#top" class="anchor-link">↑ Back to top</a>
+  </div>
+
+  <!-- TACTICS SECTION + VIDEO -->
+  <div class="content-section" id="tactics">
+    <p class="section-eyebrow">Strategy</p>
+    <h2>Tactics & Formations</h2>
+    <p>
+      Modern soccer is a tactical battle as much as a physical one. Managers like Pep Guardiola, Jürgen Klopp, and Carlo Ancelotti have turned formations into philosophies. The 4-3-3, 4-2-3-1, and 3-5-2 are some of the most common systems — but it's the players' movement, pressing triggers, and positional rotations that truly define a team's identity.
+    </p>
+    <p>
+      Watch this breakdown of how elite teams use high pressing and positional play to dominate matches:
+    </p>
+
+    <!-- EMBEDDED YOUTUBE VIDEO -->
+    <div class="video-wrapper">
+      <iframe
+        src="https://www.youtube.com/embed/q4G5yNAVHkk"
+        title="Soccer Tactics Explained"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <a href="#top" class="anchor-link">↑ Back to top</a>
+  </div>
+
+  <!-- DATA VISUALIZATION SECTION — TABLEAU -->
+  <div class="content-section" id="data">
+    <p class="section-eyebrow">Analytics</p>
+    <h2>Soccer Data Visualization</h2>
+    <p>
+      As a data science student with a passion for sports analytics, I love exploring how numbers tell the story of the game. Below is an interactive Tableau visualization showing Premier League performance data — hover and filter to explore team and player metrics.
+    </p>
+
+    <!-- LIVE TABLEAU EMBED -->
+    <div class="tableau-wrapper">
+      <div class='tableauPlaceholder' id='viz1' style='position: relative'>
+        <noscript>
+          <a href='#'>
+            <img alt='Premier League Stats' src='https://public.tableau.com/static/images/Pr/PremierLeagueStats_17/Dashboard1/1_rss.png' style='border: none' />
+          </a>
+        </noscript>
+        <object class='tableauViz' style='display:none;'>
+          <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+          <param name='embed_code_version' value='3' />
+          <param name='site_root' value='' />
+          <param name='name' value='PremierLeagueSoccerStats/PremierLeagueStats' />
+          <param name='tabs' value='no' />
+          <param name='toolbar' value='yes' />
+          <param name='animate_transition' value='yes' />
+          <param name='display_static_image' value='yes' />
+          <param name='display_spinner' value='yes' />
+          <param name='display_overlay' value='yes' />
+          <param name='display_count' value='yes' />
+          <param name='language' value='en-US' />
+        </object>
+      </div>
+      <script type='text/javascript'>
+        var divElement = document.getElementById('viz1');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+      </script>
+    </div>
+
+    <a href="#top" class="anchor-link">↑ Back to top</a>
+  </div>
+
+  <!-- APP LINK SECTION -->
+  <div class="content-section" id="app-link">
+    <p class="section-eyebrow">AI-Powered Tool</p>
+    <h2>Try the Fantasy Lineup Advisor</h2>
+    <p>
+      Not sure who to start in your Premier League fantasy team this week? Let AI analyze your squad and recommend an optimal lineup based on form, fixtures, and stats.
+    </p>
+    <div class="app-callout">
+      <h3>⚽ Premier League Fantasy Advisor</h3>
+      <p>Enter your available players and get an AI-powered starting XI recommendation — complete with tactical reasoning.</p>
+      <a href="fantasy-advisor.html" class="cta-btn">Launch the Advisor →</a>
+    </div>
+
+    <a href="#top" class="anchor-link">↑ Back to top</a>
+  </div>
+
+</div><!-- end #main-content -->
+
+<!-- FOOTER -->
+<footer id="page-footer">
+  <p>Built from scratch by Brighton Allen &nbsp;·&nbsp; <a href="index.html">← Back to Portfolio</a></p>
+</footer>
+
+</body>
+</html>
